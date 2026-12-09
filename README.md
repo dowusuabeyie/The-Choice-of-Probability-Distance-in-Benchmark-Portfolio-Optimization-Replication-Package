@@ -2,7 +2,10 @@
 
 **Replication package**
 
-Dominic Owusu Abeyie, Gabriel Asare Okyere, Collins Abaitey, and Lawrence Ebow Koomson
+Dominic Owusu Abeyie [![ORCID](https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png)](https://orcid.org/0009-0007-9335-4543),
+Gabriel Asare Okyere [![ORCID](https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png)](https://orcid.org/0000-0001-6945-667X),
+Collins Abaitey [![ORCID](https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png)](https://orcid.org/0009-0003-1346-6790),
+and Lawrence Ebow Koomson [![ORCID](https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png)](https://orcid.org/0009-0008-2131-4590)
 
 This repository contains the Python implementation, data access instructions, numerical results, and figure scripts for the manuscript and its Online Appendix. The analysis compares the Wasserstein distances W2 and W3, weighted W2, and the adaptive distance.
 
