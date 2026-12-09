@@ -1,6 +1,6 @@
-# The Choice of Probability Distance in Benchmark Portfolio Optimization
-
 **Replication package**
+
+# The Choice of Probability Distance in Benchmark Portfolio Optimization
 
 Dominic Owusu Abeyie [![ORCID](https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png)](https://orcid.org/0009-0007-9335-4543),
 Gabriel Asare Okyere [![ORCID](https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png)](https://orcid.org/0000-0001-6945-667X),
