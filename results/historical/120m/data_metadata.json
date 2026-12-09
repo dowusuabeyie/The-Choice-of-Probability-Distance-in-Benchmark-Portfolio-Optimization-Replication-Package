@@ -1,0 +1,12 @@
+{
+  "factors": 1203,
+  "industries": 1203,
+  "style": 1203,
+  "first": "1926-07",
+  "last": "2026-09",
+  "SHA256": {
+    "F-F_Research_Data_Factors_CSV.zip": "b03d39e4bb253dda0f14893db3b78e64b40b8d6549a0fc0fd4111dae84c98618",
+    "10_Industry_Portfolios_CSV.zip": "cee051709825e60cc38f2aff01c2dec52265aa7ea4a1fefa023a2c8114a5166e",
+    "6_Portfolios_2x3_CSV.zip": "28d382168866a2f424bf32da868b08895c31c954cbad948f88606cd4ef73db58"
+  }
+}

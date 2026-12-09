@@ -1,0 +1,5 @@
+quantity,published,replicated
+Benchmark mean return (%),28.9,29.128376686148517
+Benchmark std. dev. (%),48.2,48.120955688641004
+Benchmark lower 10% mean wealth,0.58,0.5755680383183196
+Benchmark upper 10% mean wealth,2.25,2.248113600823301

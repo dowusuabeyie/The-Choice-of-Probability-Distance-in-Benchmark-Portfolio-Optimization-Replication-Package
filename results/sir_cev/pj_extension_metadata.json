@@ -1,0 +1,59 @@
+{
+  "n_paths": 50000,
+  "n_steps": 300,
+  "seed": 20261109,
+  "model": "SIR-CEV as specified in Pesenti Jaimungal 2022 Appendix B.2",
+  "CoIn_cutoff": 0.25,
+  "conditional_bin_count": 40,
+  "n_quantile_bins": 60,
+  "parameters": {
+    "mu": [
+      0.05,
+      0.06
+    ],
+    "sigma": [
+      0.2,
+      0.32
+    ],
+    "beta": [
+      -0.2,
+      -0.3
+    ],
+    "rho": [
+      [
+        1.0,
+        0.25,
+        0.2
+      ],
+      [
+        0.25,
+        1.0,
+        0.3
+      ],
+      [
+        0.2,
+        0.3,
+        1.0
+      ]
+    ],
+    "benchmark_weights": [
+      0.2,
+      0.6,
+      0.1
+    ],
+    "T": 5.0,
+    "riskfree_start": 0.02,
+    "P_kappa": 1.0,
+    "P_theta": 0.02,
+    "Q_kappa": 1.0,
+    "Q_theta": 0.025,
+    "rate_vol": 0.02
+  },
+  "costs": {
+    "benchmark_cost_P_original": 0.9970518481491046,
+    "price_of_benchmark_quantile_under_CoIn": 0.9719457112833289,
+    "budget": 1.0
+  },
+  "radii": "common cash-shift equivalent: all distance metrics give epsilon for constant perturbation epsilon",
+  "code_status": "Independent reproduction; differs from original notebook implementation and Monte Carlo seed"
+}

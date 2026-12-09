@@ -1,0 +1,31 @@
+{
+  "figure": "2A",
+  "title": "Lower-tail stress calibration",
+  "scenario": "down",
+  "model": {
+    "T": 1.0,
+    "rf": 0.025,
+    "mu": 0.075,
+    "sigma": 0.2,
+    "delta": 0.6,
+    "x0": 1.0,
+    "alpha": 0.1,
+    "n_grid": 60
+  },
+  "plot_settings": {
+    "figsize": [
+      3.5,
+      2.5
+    ],
+    "x_limits": [
+      0.0,
+      1.0
+    ],
+    "y_limits": [
+      0.7,
+      1.5
+    ],
+    "x_major_step": 0.2,
+    "y_major_step": 0.1
+  }
+}

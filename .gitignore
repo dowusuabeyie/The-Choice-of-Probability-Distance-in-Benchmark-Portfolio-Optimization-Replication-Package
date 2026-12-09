@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+output/
+.vscode/
+.DS_Store
+
+# Third-party inputs and local credentials
+/data/*
+!/data/README.md
+!/data/checksums.sha256
+.env
+.env.*

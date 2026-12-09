@@ -1,0 +1,112 @@
+{
+  "T": 1.0,
+  "rf": 0.025,
+  "mu": 0.075,
+  "sigma": 0.2,
+  "equity_weight": 0.6,
+  "physical_scenarios": [
+    0.075,
+    0.015,
+    0.115
+  ],
+  "tail_probability": 0.1,
+  "pricing_budget_exact": 1.0,
+  "grid_budget": 0.9998200338360104,
+  "countermonotone_benchmark_cost": 1.0618365465453596,
+  "countermonotone_min_W2_radius_lower_bound": 0.06145127336229189,
+  "countermonotone_min_adaptive_radius_lower_bound": 0.04345261210702485,
+  "n_grid": 60,
+  "n_holdout_scenarios": 140000,
+  "simulation_seed": 20261109,
+  "sample_type": "synthetic Gaussian one-factor market, no historical data",
+  "cost_and_radii_checks": [
+    {
+      "calibration": "down",
+      "distance": "W2",
+      "radius": 0.027585570725840978,
+      "continuous_radius": 0.027237565809080856,
+      "pricing_adjustment": 4.227549753535766e-05,
+      "continuous_discounted_cost": 1.0,
+      "grid_primal_residual": 2.2416530437441295e-14,
+      "iterations": 8,
+      "solver_status": "Optimization terminated successfully"
+    },
+    {
+      "calibration": "down",
+      "distance": "W3",
+      "radius": 0.029518116457040743,
+      "continuous_radius": 0.029072902172846214,
+      "pricing_adjustment": 1.9239051704375377e-05,
+      "continuous_discounted_cost": 1.0,
+      "grid_primal_residual": 2.6160443169359615e-16,
+      "iterations": 15,
+      "solver_status": "Optimization terminated successfully"
+    },
+    {
+      "calibration": "down",
+      "distance": "weightedW2",
+      "radius": 0.02551682741151749,
+      "continuous_radius": 0.02522773884782655,
+      "pricing_adjustment": 5.3357175049087514e-05,
+      "continuous_discounted_cost": 1.0,
+      "grid_primal_residual": 2.5772569842152926e-15,
+      "iterations": 12,
+      "solver_status": "Optimization terminated successfully"
+    },
+    {
+      "calibration": "down",
+      "distance": "adaptive",
+      "radius": 0.031889898174276086,
+      "continuous_radius": 0.03148178027317419,
+      "pricing_adjustment": 4.011661782216748e-05,
+      "continuous_discounted_cost": 1.0,
+      "grid_primal_residual": 2.9481625474225837e-15,
+      "iterations": 9,
+      "solver_status": "Optimization terminated successfully"
+    },
+    {
+      "calibration": "broad",
+      "distance": "W2",
+      "radius": 0.031915106506228516,
+      "continuous_radius": 0.03156022432907665,
+      "pricing_adjustment": 5.8971636494493736e-05,
+      "continuous_discounted_cost": 1.0,
+      "grid_primal_residual": 3.179271082509594e-14,
+      "iterations": 7,
+      "solver_status": "Optimization terminated successfully"
+    },
+    {
+      "calibration": "broad",
+      "distance": "W3",
+      "radius": 0.03213965395492352,
+      "continuous_radius": 0.03168155816790529,
+      "pricing_adjustment": 2.4658184601437696e-05,
+      "continuous_discounted_cost": 1.0,
+      "grid_primal_residual": 1.25272784767122e-16,
+      "iterations": 13,
+      "solver_status": "Optimization terminated successfully"
+    },
+    {
+      "calibration": "broad",
+      "distance": "weightedW2",
+      "radius": 0.03261879912924855,
+      "continuous_radius": 0.03229681516718261,
+      "pricing_adjustment": 8.657458319472267e-05,
+      "continuous_discounted_cost": 1.0,
+      "grid_primal_residual": 2.8946029601017997e-15,
+      "iterations": 8,
+      "solver_status": "Optimization terminated successfully"
+    },
+    {
+      "calibration": "broad",
+      "distance": "adaptive",
+      "radius": 0.033387090942818644,
+      "continuous_radius": 0.03296982281916225,
+      "pricing_adjustment": 4.5124042502142624e-05,
+      "continuous_discounted_cost": 1.0,
+      "grid_primal_residual": 7.750159021491232e-14,
+      "iterations": 8,
+      "solver_status": "Optimization terminated successfully"
+    }
+  ]
+}

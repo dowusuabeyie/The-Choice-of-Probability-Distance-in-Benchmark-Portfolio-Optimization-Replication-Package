@@ -1,0 +1,9 @@
+calibration,distance,radius,continuous_radius,pricing_adjustment,continuous_discounted_cost,grid_primal_residual,iterations,solver_status
+down,W2,0.0275855707258,0.0272375658091,4.22754975354e-05,1,2.24165304374e-14,8,Optimization terminated successfully
+down,W3,0.029518116457,0.0290729021728,1.92390517044e-05,1,2.61604431694e-16,15,Optimization terminated successfully
+down,weightedW2,0.0255168274115,0.0252277388478,5.33571750491e-05,1,2.57725698422e-15,12,Optimization terminated successfully
+down,adaptive,0.0318898981743,0.0314817802732,4.01166178222e-05,1,2.94816254742e-15,9,Optimization terminated successfully
+broad,W2,0.0319151065062,0.0315602243291,5.89716364945e-05,1,3.17927108251e-14,7,Optimization terminated successfully
+broad,W3,0.0321396539549,0.0316815581679,2.46581846014e-05,1,1.25272784767e-16,13,Optimization terminated successfully
+broad,weightedW2,0.0326187991292,0.0322968151672,8.65745831947e-05,1,2.8946029601e-15,8,Optimization terminated successfully
+broad,adaptive,0.0333870909428,0.0329698228192,4.51240425021e-05,1,7.75015902149e-14,8,Optimization terminated successfully

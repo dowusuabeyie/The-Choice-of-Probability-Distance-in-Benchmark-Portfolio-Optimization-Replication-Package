@@ -1,0 +1,422 @@
+{
+  "cases": [
+    {
+      "N": 16,
+      "method": "W2",
+      "radius": 0.041666666666666664,
+      "distance": 0.041666666666666664,
+      "risk": -0.714104649251613,
+      "risk_gain": 0.04808902425161298,
+      "budget": 0.5138516959240895,
+      "budget_slack": 0.06948163740924385,
+      "min_step": 0.06701275300894893,
+      "norm_dist_from_stress": 2.035002156386646e-05
+    },
+    {
+      "N": 16,
+      "method": "W3",
+      "radius": 0.04543386691834417,
+      "distance": 0.04543386691834418,
+      "risk": -0.7153274682515957,
+      "risk_gain": 0.049311843251595606,
+      "budget": 0.51940065737513,
+      "budget_slack": 0.0639326759582034,
+      "min_step": 0.06449082762872027,
+      "norm_dist_from_stress": 0.008805723954321337
+    },
+    {
+      "N": 16,
+      "method": "weighted_W2",
+      "radius": 0.05508135702692049,
+      "distance": 0.05508135702692049,
+      "risk": -0.7144152112093856,
+      "risk_gain": 0.04839958620938561,
+      "budget": 0.5164946032456835,
+      "budget_slack": 0.06683873008764984,
+      "min_step": 0.0645878880045968,
+      "norm_dist_from_stress": 0.005296893149654967
+    },
+    {
+      "N": 16,
+      "method": "adaptive",
+      "radius": 0.04884114409768503,
+      "distance": 0.048841144097685044,
+      "risk": -0.716174493168742,
+      "risk_gain": 0.050158868168741995,
+      "budget": 0.5220224150077883,
+      "budget_slack": 0.06131091832554503,
+      "min_step": 0.0625,
+      "norm_dist_from_stress": 0.014334142237954822
+    },
+    {
+      "N": 64,
+      "method": "W2",
+      "radius": 0.041666666666666664,
+      "distance": 0.041666666666666664,
+      "risk": -0.7147370306949018,
+      "risk_gain": 0.04811105413240187,
+      "budget": 0.5137540508815237,
+      "budget_slack": 0.06957928245180967,
+      "min_step": 0.016752671658843976,
+      "norm_dist_from_stress": 1.2715851583575684e-06
+    },
+    {
+      "N": 64,
+      "method": "W3",
+      "radius": 0.04546163484294317,
+      "distance": 0.045461634842943174,
+      "risk": -0.7159855076048719,
+      "risk_gain": 0.049359531042371854,
+      "budget": 0.519285980934127,
+      "budget_slack": 0.06404735239920634,
+      "min_step": 0.01611085896589204,
+      "norm_dist_from_stress": 0.00879415169379179
+    },
+    {
+      "N": 64,
+      "method": "weighted_W2",
+      "radius": 0.05511741589472523,
+      "distance": 0.05511741589472523,
+      "risk": -0.7150715892878121,
+      "risk_gain": 0.048445612725312004,
+      "budget": 0.5164119418355035,
+      "budget_slack": 0.06692139149782983,
+      "min_step": 0.016122659733210698,
+      "norm_dist_from_stress": 0.005310584122088467
+    },
+    {
+      "N": 64,
+      "method": "adaptive",
+      "radius": 0.04885741309120698,
+      "distance": 0.04885741309120699,
+      "risk": -0.7168209067873123,
+      "risk_gain": 0.050194930224812195,
+      "budget": 0.5219390332058512,
+      "budget_slack": 0.06139430012748215,
+      "min_step": 0.015625,
+      "norm_dist_from_stress": 0.014397983766483564
+    },
+    {
+      "N": 256,
+      "method": "W2",
+      "radius": 0.041666666666666664,
+      "distance": 0.041666666666666664,
+      "risk": -0.7147765542001837,
+      "risk_gain": 0.048112430665027406,
+      "budget": 0.5137479489562989,
+      "budget_slack": 0.06958538437703443,
+      "min_step": 0.004188159848828477,
+      "norm_dist_from_stress": 7.947293549186809e-08
+    },
+    {
+      "N": 256,
+      "method": "W3",
+      "radius": 0.04546336921224017,
+      "distance": 0.04546336921224019,
+      "risk": -0.7160266744877293,
+      "risk_gain": 0.04936255095257304,
+      "budget": 0.5192751755533982,
+      "budget_slack": 0.06405815777993518,
+      "min_step": 0.004027000452415441,
+      "norm_dist_from_stress": 0.00879317368114218
+    },
+    {
+      "N": 256,
+      "method": "weighted_W2",
+      "radius": 0.05511966879072001,
+      "distance": 0.05511966879072001,
+      "risk": -0.7151126134731505,
+      "risk_gain": 0.04844848993799414,
+      "budget": 0.5164067727121459,
+      "budget_slack": 0.06692656062118751,
+      "min_step": 0.0040292093417964026,
+      "norm_dist_from_stress": 0.005311446645695415
+    },
+    {
+      "N": 256,
+      "method": "adaptive",
+      "radius": 0.04885842972343125,
+      "distance": 0.048858429723431254,
+      "risk": -0.7168613076338637,
+      "risk_gain": 0.05019718409870738,
+      "budget": 0.5219338219713977,
+      "budget_slack": 0.061399511361935666,
+      "min_step": 0.00390625,
+      "norm_dist_from_stress": 0.014401964124642345
+    },
+    {
+      "N": 1024,
+      "method": "W2",
+      "radius": 0.041666666666666664,
+      "distance": 0.04166666666666667,
+      "risk": -0.7147790244179562,
+      "risk_gain": 0.048112516697008854,
+      "budget": 0.513747567589446,
+      "budget_slack": 0.06958576574388742,
+      "min_step": 0.0010470398361834832,
+      "norm_dist_from_stress": 4.967054029117336e-09
+    },
+    {
+      "N": 1024,
+      "method": "W3",
+      "radius": 0.045463477605927616,
+      "distance": 0.04546347760592762,
+      "risk": -0.7160292486676723,
+      "risk_gain": 0.049362740946725,
+      "budget": 0.519274048001311,
+      "budget_slack": 0.06405928533202232,
+      "min_step": 0.0010067058534477535,
+      "norm_dist_from_stress": 0.008793104659044117
+    },
+    {
+      "N": 1024,
+      "method": "weighted_W2",
+      "radius": 0.05511980959366228,
+      "distance": 0.055119809593662285,
+      "risk": -0.7151151774869121,
+      "risk_gain": 0.04844866976596482,
+      "budget": 0.5164064496310468,
+      "budget_slack": 0.06692688370228661,
+      "min_step": 0.0010072123146771528,
+      "norm_dist_from_stress": 0.0053115005803140705
+    },
+    {
+      "N": 1024,
+      "method": "adaptive",
+      "radius": 0.04885849326224289,
+      "distance": 0.04885849326224289,
+      "risk": -0.7168638326867551,
+      "risk_gain": 0.050197324965807824,
+      "budget": 0.5219334962697446,
+      "budget_slack": 0.06139983706358876,
+      "min_step": 0.0009765625,
+      "norm_dist_from_stress": 0.014402212859171313
+    },
+    {
+      "N": 4096,
+      "method": "W2",
+      "radius": 0.041666666666666664,
+      "distance": 0.04166666666666667,
+      "risk": -0.7147791788065618,
+      "risk_gain": 0.04811252207400259,
+      "budget": 0.5137475437540312,
+      "budget_slack": 0.06958578957930217,
+      "min_step": 0.0002617599570766682,
+      "norm_dist_from_stress": 3.104408631163987e-10
+    },
+    {
+      "N": 4096,
+      "method": "W3",
+      "radius": 0.045463484380515916,
+      "distance": 0.045463484380515916,
+      "risk": -0.7160294095930412,
+      "risk_gain": 0.04936275286048192,
+      "budget": 0.5192739210740058,
+      "budget_slack": 0.06405941225932754,
+      "min_step": 0.0002516737030395788,
+      "norm_dist_from_stress": 0.008793100098714968
+    },
+    {
+      "N": 4096,
+      "method": "weighted_W2",
+      "radius": 0.05511981839383422,
+      "distance": 0.05511981839383422,
+      "risk": -0.7151153377377808,
+      "risk_gain": 0.04844868100522149,
+      "budget": 0.5164064294384354,
+      "budget_slack": 0.06692690389489797,
+      "min_step": 0.0002517974671036871,
+      "norm_dist_from_stress": 0.0053115039513328315
+    },
+    {
+      "N": 4096,
+      "method": "adaptive",
+      "radius": 0.04885849723341587,
+      "distance": 0.048858497233415864,
+      "risk": -0.7168639905025608,
+      "risk_gain": 0.050197333770001525,
+      "budget": 0.5219334759133931,
+      "budget_slack": 0.06139985741994025,
+      "min_step": 0.000244140625,
+      "norm_dist_from_stress": 0.014402228404931541
+    }
+  ],
+  "diagnostics": [
+    {
+      "N": 16,
+      "c": 1.0000000000000013,
+      "A": 1.0546875000000007,
+      "dual_gap": 1.3877787807814457e-17,
+      "adapt_distance_gap": 1.3877787807814457e-17,
+      "stress_radius_adapt": 0.04884114409768503
+    },
+    {
+      "N": 32,
+      "c": 0.9999999999999998,
+      "A": 1.0553385416666665,
+      "dual_gap": 0.0,
+      "adapt_distance_gap": 0.0,
+      "stress_radius_adapt": 0.048854159725923454
+    },
+    {
+      "N": 64,
+      "c": 1.0,
+      "A": 1.0555013020833335,
+      "dual_gap": -6.938893903907228e-18,
+      "adapt_distance_gap": 6.938893903907228e-18,
+      "stress_radius_adapt": 0.04885741309120698
+    },
+    {
+      "N": 128,
+      "c": 1.0,
+      "A": 1.0555419921875,
+      "dual_gap": -6.938893903907228e-18,
+      "adapt_distance_gap": 6.938893903907228e-18,
+      "stress_radius_adapt": 0.04885822639867869
+    },
+    {
+      "N": 256,
+      "c": 1.0000000000000002,
+      "A": 1.0555521647135417,
+      "dual_gap": -6.938893903907228e-18,
+      "adapt_distance_gap": 6.938893903907228e-18,
+      "stress_radius_adapt": 0.04885842972343125
+    },
+    {
+      "N": 512,
+      "c": 1.0000000000000004,
+      "A": 1.0555547078450522,
+      "dual_gap": -6.938893903907228e-18,
+      "adapt_distance_gap": 6.938893903907228e-18,
+      "stress_radius_adapt": 0.04885848055448717
+    },
+    {
+      "N": 1024,
+      "c": 1.0,
+      "A": 1.0555553436279297,
+      "dual_gap": 6.938893903907228e-18,
+      "adapt_distance_gap": 0.0,
+      "stress_radius_adapt": 0.04885849326224289
+    },
+    {
+      "N": 4096,
+      "c": 1.0,
+      "A": 1.055555542310079,
+      "dual_gap": 1.3877787807814457e-17,
+      "adapt_distance_gap": -6.938893903907228e-18,
+      "stress_radius_adapt": 0.04885849723341587
+    }
+  ],
+  "weight_perturbations": [
+    {
+      "N": 512,
+      "eta": 0.005,
+      "observed_L2": 9.144423279326713e-05,
+      "proved_bound": 0.0608528589258864,
+      "min_step_w": 0.0020455674272581437,
+      "min_step_v": 0.0020426070301551302,
+      "budget_slack_w": 0.07207777210952249,
+      "budget_slack_v": 0.07207624110234157
+    },
+    {
+      "N": 512,
+      "eta": 0.01,
+      "observed_L2": 0.00018297276475474425,
+      "proved_bound": 0.08595914333627572,
+      "min_step_w": 0.0020455674272581437,
+      "min_step_v": 0.0020396508581865813,
+      "budget_slack_w": 0.07207777210952249,
+      "budget_slack_v": 0.0720743669464915
+    },
+    {
+      "N": 512,
+      "eta": 0.02,
+      "observed_L2": 0.00036631447076482677,
+      "proved_bound": 0.12123497287034025,
+      "min_step_w": 0.0020455674272581437,
+      "min_step_v": 0.00203375138759454,
+      "budget_slack_w": 0.07207777210952249,
+      "budget_slack_v": 0.07206959155124792
+    },
+    {
+      "N": 512,
+      "eta": 0.04,
+      "observed_L2": 0.000734358189202819,
+      "proved_bound": 0.17043822532688507,
+      "min_step_w": 0.0020455674272581437,
+      "min_step_v": 0.00202200532632979,
+      "budget_slack_w": 0.07207777210952249,
+      "budget_slack_v": 0.07205594606731991
+    }
+  ],
+  "generic_solver": [
+    {
+      "N": 8,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "iterations": 11,
+      "max_constraint_violation": 7.953880609701258e-14,
+      "error_vs_unregularized_analytic": 7.950963616794858e-09,
+      "regularization_tau": 0.0,
+      "objective": -0.7141059686538492,
+      "budget_slack": 0.06104406923652517
+    },
+    {
+      "N": 16,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "iterations": 8,
+      "max_constraint_violation": 3.59391336135495e-13,
+      "error_vs_unregularized_analytic": 4.7107825841829426e-08,
+      "regularization_tau": 0.0,
+      "objective": -0.7161744931728521,
+      "budget_slack": 0.061310931486462716
+    },
+    {
+      "N": 24,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "iterations": 8,
+      "max_constraint_violation": 1.239283849152617e-12,
+      "error_vs_unregularized_analytic": 2.6769625974367076e-08,
+      "regularization_tau": 0.0,
+      "objective": -0.71655755310949,
+      "budget_slack": 0.061360319881009984
+    },
+    {
+      "N": 32,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "iterations": 10,
+      "max_constraint_violation": 1.0850695342234928e-15,
+      "error_vs_unregularized_analytic": 2.310349697811778e-09,
+      "regularization_tau": 0.0,
+      "objective": -0.7166916240747059,
+      "budget_slack": 0.061377625197446606
+    },
+    {
+      "N": 48,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "iterations": 10,
+      "max_constraint_violation": 6.068982122409139e-13,
+      "error_vs_unregularized_analytic": 1.2854367498104822e-08,
+      "regularization_tau": 0.0,
+      "objective": -0.7167873890521218,
+      "budget_slack": 0.06138998028905884
+    }
+  ],
+  "regularized_solver": [
+    {
+      "N": 24,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "iterations": 8,
+      "max_constraint_violation": 1.6836892123561764e-12,
+      "error_vs_unregularized_analytic": 3.2166786665931604e-05,
+      "regularization_tau": 0.04,
+      "objective": -0.7165157073211524,
+      "budget_slack": 0.06137461076405715
+    }
+  ]
+}

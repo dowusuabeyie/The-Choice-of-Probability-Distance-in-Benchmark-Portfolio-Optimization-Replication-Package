@@ -1,0 +1,12 @@
+{
+  "n": 50000,
+  "benchmark_tvar_10_risk": -0.5755680383183196,
+  "benchmark_upper10_wealth": 2.248113600823301,
+  "return_mean": 0.29128376686148516,
+  "return_sd": 0.48120955688641004,
+  "discounted_benchmark_cost": 0.9970518481491046,
+  "mean_discount_factor": 0.8814047976644931,
+  "benchmark_mean_wealth": 1.2912837668614852,
+  "benchmark_p01": 0.4142762769075776,
+  "benchmark_p99": 2.6416426001832676
+}
